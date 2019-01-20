@@ -161,6 +161,9 @@ We have the result.
 * Two phases : Splitting and Merging  
 * Splitting phase leads to faster sorting during the Merging phase  
 * Splitting is logical. We don;t create new arrays  
+* NOT an in-place algorithm  
+* O(nlogn) - bases 2. We're repeatedly dividing the array in half during the splitting phase  
+* Stable algorithm  
 
 #### Splitting Phase
 * Start with an unsorted array.  

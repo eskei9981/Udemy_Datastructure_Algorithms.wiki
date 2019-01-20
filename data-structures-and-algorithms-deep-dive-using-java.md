@@ -1,6 +1,7 @@
 # Udemy course study note
 
-## Stable vs Unstable Sort
+## Sort Alrogithms
+### Stable vs Unstable Sort
 This concept comes When you have a duplicated value in the array.  
 When we sort the array, the original order of 9 will be preserved?  
 
@@ -55,7 +56,7 @@ Bubble sort is a stable sort algorithm.
 In a nutshell, stable sort algorithms copy the relative ordering of same value, while unstable sort algorithms do not.  
 
 
-## Bubble Sort
+### Bubble Sort
 In-place algorithm  
 O(n^2) time complexity - quadratic  
 It will take 100 steps to sort 10 items,  
@@ -64,7 +65,7 @@ It will take 100 steps to sort 10 items,
 Algorithm degrades quickly . 
 
 
-## Selection Sort  
+### Selection Sort  
   
 |0|1 |2  |3 |4 |5 |6|  
 --|--|---|--|--|--|--  
@@ -90,7 +91,7 @@ index used to traverse the array from left to right
 * Unstable algorithm 
 
 
-## Insertion Sort
+### Insertion Sort
 
 |0|1 |2  |3 |4 |5 |6|  
 --|--|---|--|--|--|--  
@@ -114,7 +115,7 @@ the value we want to insert into the sorted partition - array[firstUnsortedIndex
 * Stable algorithm  
 
 
-## Shell Sort
+### Shell Sort
 * Variation of Insertion Sort  
 * Insertion sort chooses which element to insert using a gap of 1  
 * Shell Sort starts out using a larger gap value  
@@ -127,7 +128,7 @@ the value we want to insert into the sorted partition - array[firstUnsortedIndex
 * By the time we get to insertion sort, the array has been partially sorted, so there's less shifting required  
 * About how to select the initial gap, there're several approaches, and which one you choose will affect to the  time complexity.  
 
-### Knuth Sequence
+#### Knuth Sequence
 
 |k| Gap(interval)|  
 --|---------------  
@@ -141,4 +142,14 @@ the value we want to insert into the sorted partition - array[firstUnsortedIndex
 * We set k based on the length of the array  
 * We want the gap to be as close as possible to the length of the array we want to sort, without being greater than length  
 
-  
+
+### Factorial Algorithm
+1. If num is equal to 0, the factorial is 1.  
+Stop.  
+We have the result.  
+2. Set multiplier to 1.  
+3. Set factorial to 1.  
+4. While multiplier is not equal to num, do steps 5 and 6.  
+5. Multiply factorial by multiplier and assign the result to factorial.  
+6. Add 1 to multiplier.  
+7. Stop. The result is factorial.  
